@@ -1,0 +1,5 @@
+tier = 0
+verify_fast = [
+  "python3 -c \"import json, pathlib; json.loads(pathlib.Path('plugins/follow-ups/plugin.json').read_text(encoding='utf-8'))\"",
+]
+direct_paths = ["**"]
