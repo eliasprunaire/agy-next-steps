@@ -1,4 +1,4 @@
-tier = 0
+tier = 0  # sans PR
 verify_fast = [
   "python3 -c \"import json, pathlib; json.loads(pathlib.Path('plugins/follow-ups/plugin.json').read_text(encoding='utf-8'))\"",
 ]
